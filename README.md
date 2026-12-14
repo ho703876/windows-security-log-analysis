@@ -37,7 +37,7 @@ Two failed login events were identified.
 
 - Date: 14-12-2026
 - First failed attempt: 23:45:11
-- Second failed attempt: 23:45:23
+- Second failed attempt: 23:55:53
 - Target Account: Kowsic
 - Logon Type: 2 (Interactive)
 - Failure Reason: Unknown user name or bad password
