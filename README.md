@@ -66,6 +66,9 @@ The successful events were service logons under the SYSTEM account. They cannot 
 - Windows Security Logs
 - GitHub
 
+### Investigation Report
+
+[View Windows Security Log Analysis Report](reports/Windows_Security_Log_Analysis_Report.pdf)
 ### 5. Evidence
 
 Screenshots are available in the evidence folder.
